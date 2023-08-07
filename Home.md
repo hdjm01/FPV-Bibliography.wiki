@@ -1,4 +1,4 @@
-Welcome to the Open-FPV-Racing-Bibliography wiki!
+Dieses Projekt befasst sich mit Docbook und FPV Racing. Bisher ist es noch ein Übungsprojekt.
 
 # News
 
